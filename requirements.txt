@@ -7,3 +7,5 @@ catboost
 xgboost
 dataclasses
 dill
+xgboost
+catboost
